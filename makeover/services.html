@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services</title>
+    <style>
+         body {
+margin: 0;
+font-style:  Roboto;
+background: #EBE7E7;
+}
+        .logo{
+            align-items: start;
+        }
+        .navbar {
+            display: flex;
+            position: static;
+            align-items: center;
+            justify-content: space-between;
+            top: 0px;
+            background:#583150;
+            background-blend-mode: darken;
+            background-size: cover;
+            color: white;
+            padding: 10px 20px;
+        }
+
+        .nav-list {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-list li {
+            margin-right: 20px;
+        }
+
+        .nav-list li:last-child {
+            margin-right: 0;
+        }
+
+        .nav-list li a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            transition: color 0.3s ease-in-out;
+        }
+
+        .nav-list li a:hover {
+            color: #96906f;
+            /* Change the color on hover */
+        }
+
+        .rightNav {
+            text-align: right;
+        }
+
+        #search {
+            padding: 8px;
+            font-size: 16px;
+            border: 2px solid #fff;
+            border-radius: 8px;
+           color: #96906f;
+           max-width: 100%;
+        }
+        .team {
+    padding: 30px 0;
+    text-align: center;
+}
+
+.team h1 {
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.team-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.card {
+    background-color: white;
+    border-radius: 6px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    width: 18rem;
+    height: 25rem;
+    margin-top: 10px;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.5);
+}
+
+.card-img {
+    width: 18rem;
+    height: 12rem;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: fill;
+}
+
+.card-info button {
+    margin: 2rem 1rem;
+}
+
+.card-name {
+    font-size: 1rem;
+    margin: 10px 0;
+}
+
+.card-role {
+    font-size: 1rem;
+    color: #0a0909;
+    margin: 5px 0;
+}
+button {
+    border: none;
+    outline: 0;
+    
+    font-size: 1rem;
+    color: white;
+   padding: 10px 40px;
+  background-color: #691457; /* Initial background color */
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); 
+    text-align: center;
+    cursor: pointer;
+    width: 15rem;
+    border-radius: 4px;
+}
+.footer {
+  position: absolute;
+  top: 220%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 1280px;
+  width: 95%;
+  background:#583150;
+  border-radius: 6px;
+ 
+}
+.footer .footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3.5rem;
+  padding: 60px;
+}
+.footer-row .footer-col h4 {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+.footer-col .links {
+  margin-top: 20px;
+}
+.footer-col .links li {
+  list-style: none;
+  margin-bottom: 10px;
+}
+.footer-col .links li a {
+  text-decoration: none;
+  color: #bfbfbf;
+}
+.footer-col .links li a:hover {
+  color: #fff;
+}
+.footer-col p {
+  margin: 20px 0;
+  color: #bfbfbf;
+  max-width: 300px;
+}
+.footer-col form {
+  display: flex;
+  gap: 5px;
+}
+.footer-col input {
+  height: 40px;
+  border-radius: 6px;
+  background: none;
+  width: 100%;
+  outline: none;
+  border: 1px solid #7489C6 ;
+  caret-color: #fff;
+  color: #fff;
+  padding-left: 10px;
+}
+.footer-col input::placeholder {
+  color: #ccc;
+}
+ .footer-col form button {
+  background: #fff;
+  outline: none;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+.footer-col form button:hover {
+  background: #cecccc;
+}
+.footer-col .icons {
+
+  
+  cursor: pointer;
+  text-align: end;
+}
+.footer-col .icons i {
+  color: #afb6c7;
+}
+.footer-col .icons i:hover  {
+  color: #fff;
+}
+@media (max-width: 768px) {
+  .footer {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    border-radius: 0;
+  }
+  .footer .footer-row {
+    padding: 20px;
+    gap: 1rem;
+  }
+  .footer-col form {
+    display: block;
+  }
+  .footer-col form :where(input, button) {
+    width: 100%;
+  }
+  .footer-col form button {
+    margin: 10px 0 0 0;
+  }
+}
+@media (max-width: 1024px) {
+  .footer {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    border-radius: 0;
+  }
+  .footer .footer-row {
+    padding: 20px;
+    gap: 1rem;
+  }
+  .footer-col form {
+    display: block;
+  }
+  .footer-col form :where(input, button) {
+    width: 100%;
+  }
+  .footer-col form button {
+    margin: 10px 0 0 0;
+  }
+}
+
+
+
+
+
+    </style>
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">
+        <img src="bueaty_lg2-removebg-preview.png" width="100px">
+    </div>
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="services.html">Contact</a></li>
+        </ul>
+        <div class="rightNav">
+            <input type="text" name="search" id="search" placeholder="Search">
+          <a href="signup.html"> <img src="proicon.jpg" width="40px" margin-top="300px" margin-bottom="300px"></a>
+        </div>
+    </nav> 
+    
+    <section class="team">
+        <h1>SERVICES</h1>
+        <div class="team-cards">
+          
+            <!-- Cards here -->
+            <!-- Card 1 -->
+          
+            <div class="card">
+                <div class="card-img">
+                    <img src=
+"bride new.jpg" alt="User 1">
+                </div>
+                <div class="card-info">
+                    <h2 class="card-name">Bridal Makeup</h2>
+                    <p class="card-role">An Exceptional Bridal Makeup, Hair dressing Outfit and Jewellery Make You Look Dazzling On Life's Unforgettable Day At The Wedding.</p>
+                    <p><button class="button">Book Now</button></p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+          
+            <div class="card">
+                <div class="card-img">
+                    <img src="party n.jpg" alt="User 2">
+                </div>
+                <div class="card-info">
+                    <h2 class="card-name">Party Makeup</h2>
+                    <p class="card-role">Parties Play A Significant Role in Every Woman Life.  Females are Over The Moon And Pen Down Plans To Get Ready Ideally.
+
+                    </p>
+                    <p><button class="button">Book Now</button></p>
+                </div>
+            </div>
+          
+            <!-- Card 3 -->
+          
+            <div class="card">
+                <div class="card-img">
+                    <img src="saree drap.jpg" alt="User 3">
+                </div>
+                <div class="card-info">
+                    <h2 class="card-name">Saree Draping</h2>
+                    <p class="card-role">The Ethnic And Most Prevalent Traditional Wear For Any Indian Woman is The Saree.  Every Indian Woman Loves To Drap A Saree.</p>
+                    
+                    <p><button class="button">Book Now</button></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="team">
+        <div class="team-cards">
+          
+            <!-- Cards here -->
+            <!-- Card 1 -->
+          
+            <div class="card">
+                <div class="card-img">
+                    <img src=
+"hair brid.jpg" alt="User 1">
+                </div>
+                <div class="card-info">
+                    <h2 class="card-name">Hair Styling</h2>
+                    <p class="card-role">Holding Hands With A Professional Hairstylist is Essential, Whether it's A Wedding Party, Or Updating Looks. A Hair Stylist Helps You.</p>
+                   
+                    <p><button class="button">Book Now</button></p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+          
+            <div class="card">
+                <div class="card-img">
+                    <img src="bridel3.jpeg" alt="User 2">
+                </div>
+                <div class="card-info">
+                    <h2 class="card-name">Bridal Makeup Family Package</h2>
+                    <p class="card-role">A Wedding is An Exordinary Occasion And The Most Awaited Day For Any Individual In Life,  Weddings Indeed Trigger.</p>
+                   
+                    <p><button class="button">Book Now</button></p>
+                </div>
+            </div>
+          
+            <!-- Card 3 -->
+          
+            <div class="card">
+                <div class="card-img">
+                    <img src="party n2.jpg" alt="User 3">
+                </div>
+                <div class="card-info">
+                    <h2 class="card-name">Party Makeup Bulk Package</h2>
+                    <p class="card-role">Makeup Adds Beauty To Life And is An Indispensable Part of Womans Life.  Women Have Been More Consious About.
+                    </p>
+                    
+                    <p><button class="button">Book Now</button></p>
+                </div>
+            </div>
+        </div>
+    </section>
+<section class="footer">
+      <div class="footer-row">
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="links">
+            <li><a href="#">Mission</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Industries</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Other Links</h4>
+          <ul class="links">
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cancellation and Refund</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="links" style="color:#bfbfbf;">
+            <li><img src="map.png" width="20px">8-2-686/DR/9. Banjara Hills, Hyderabad, Telangana 500034</li>
+            <li><img src="phone.png" width="20px">+91-869-011-0011</li>
+            <li><img src="email.png" width="20px">bookingmyna@gmail.com</li>
+          </ul>
+          
+         
+        </div>
+        <div style="color:#bfbfbf">
+          _______________________________________________________________________________________________________________________
+      
+    <br>&copy;2008-2025 Makeover Booking Service. All Rights Reserved
+    </div>
+    </div>
+    </div>
+    </section>
+</body>
+</html>

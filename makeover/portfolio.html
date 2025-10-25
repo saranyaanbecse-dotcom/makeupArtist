@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>portfolio</title>
+    <style>
+         * {
+box-sizing: border-box;
+}
+
+body {
+margin: 0;
+font-style:  Roboto;
+background: #EBE7E7;
+}
+         .logo{
+            align-items: start;
+        }
+        .navbar {
+            display: flex;
+            position: static;
+            align-items: center;
+            justify-content: space-between;
+            top: 0px;
+            background:#583150;
+            background-blend-mode: darken;
+            background-size: cover;
+            color: white;
+            padding: 10px 20px;
+        }
+
+        .nav-list {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-list li {
+            margin-right: 20px;
+        }
+
+        .nav-list li:last-child {
+            margin-right: 0;
+        }
+
+        .nav-list li a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            transition: color 0.3s ease-in-out;
+        }
+
+        .nav-list li a:hover {
+            color: #96906f;
+            /* Change the color on hover */
+        }
+
+        .rightNav {
+            text-align: right;
+        }
+
+        #search {
+            padding: 8px;
+            font-size: 16px;
+            border: 2px solid #fff;
+            border-radius: 8px;
+           color: #96906f;
+           max-width: 100%;
+        }
+        #gallery {
+display: flex;
+flex-direction: row;
+flex-wrap: wrap;
+justify-content: center;
+align-items: center;
+padding: 2px 4px;
+}
+
+#gallery img {
+width: 400px;
+height: 300px;
+object-fit: cover;
+margin-top: 20px;
+padding: 2px 4px;
+border-radius: 10px;
+}
+.footer {
+  position: absolute;
+  top: 300%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 1280px;
+  width: 95%;
+  background:#583150;
+  border-radius: 6px;
+ 
+}
+.footer .footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3.5rem;
+  padding: 60px;
+}
+.footer-row .footer-col h4 {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+.footer-col .links {
+  margin-top: 20px;
+}
+.footer-col .links li {
+  list-style: none;
+  margin-bottom: 10px;
+}
+.footer-col .links li a {
+  text-decoration: none;
+  color: #bfbfbf;
+}
+.footer-col .links li a:hover {
+  color: #fff;
+}
+.footer-col p {
+  margin: 20px 0;
+  color: #bfbfbf;
+  max-width: 300px;
+}
+.footer-col form {
+  display: flex;
+  gap: 5px;
+}
+.footer-col input {
+  height: 40px;
+  border-radius: 6px;
+  background: none;
+  width: 100%;
+  outline: none;
+  border: 1px solid #7489C6 ;
+  caret-color: #fff;
+  color: #fff;
+  padding-left: 10px;
+}
+.footer-col input::placeholder {
+  color: #ccc;
+}
+ .footer-col form button {
+  background: #fff;
+  outline: none;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+.footer-col form button:hover {
+  background: #cecccc;
+}
+.footer-col .icons {
+
+  
+  cursor: pointer;
+  text-align: end;
+}
+.footer-col .icons i {
+  color: #afb6c7;
+}
+.footer-col .icons i:hover  {
+  color: #fff;
+}
+@media (max-width: 768px) {
+  .footer {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    border-radius: 0;
+  }
+  .footer .footer-row {
+    padding: 20px;
+    gap: 1rem;
+  }
+  .footer-col form {
+    display: block;
+  }
+  .footer-col form :where(input, button) {
+    width: 100%;
+  }
+  .footer-col form button {
+    margin: 10px 0 0 0;
+  }
+}
+@media (max-width: 1024px) {
+  .footer {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    border-radius: 0;
+  }
+  .footer .footer-row {
+    padding: 20px;
+    gap: 1rem;
+  }
+  .footer-col form {
+    display: block;
+  }
+  .footer-col form :where(input, button) {
+    width: 100%;
+  }
+  .footer-col form button {
+    margin: 10px 0 0 0;
+  }
+}
+
+    </style>
+</head>
+<body>
+   <nav class="navbar">
+    <div class="logo">
+        <img src="bueaty_lg2-removebg-preview.png" width="100px">
+    </div>
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="rightNav">
+            <input type="text" name="search" id="search" placeholder="Search">
+          <a href="signup.html"> <img src="proicon.jpg" width="40px" margin-top="300px" margin-bottom="300px"></a>
+        </div>
+    </nav> 
+    <div id="gallery">
+    <img src="bridel2.jpeg"/>
+    <img src="bridel3.jpeg"/>
+    <img src="face1-removebg-preview.png"/>
+    <img src="bridel5.jpg"/>
+    <img src="bridel6.jpg"/>
+    <img src="party w2.jpg"/>
+    <img src="hairst2.jpg"/>
+    <img src="hairst.jpg"/>
+    <img src="hair brid.jpg"/>
+    <img src="party w.jpg"/>
+    <img src="party ma1.jpg"/>
+    <img src="party saree.jpg"/>
+    <img src="chudi.jpg"/>
+    <img src="chudi2.jpg"/>
+    <img src="bride new.jpg"/>
+  </div>    
+ <section class="footer">
+      <div class="footer-row">
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="links">
+            <li><a href="#">Mission</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Industries</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Other Links</h4>
+          <ul class="links">
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cancellation and Refund</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="links" style="color:#bfbfbf;">
+            <li><img src="map.png" width="20px">8-2-686/DR/9. Banjara Hills, Hyderabad, Telangana 500034</li>
+            <li><img src="phone.png" width="20px">+91-869-011-0011</li>
+            <li><img src="email.png" width="20px">bookingmyna@gmail.com</li>
+          </ul>
+          
+         
+        </div>
+        <div style="color:#bfbfbf">
+          _______________________________________________________________________________________________________________________
+      
+    <br>&copy;2008-2025 Makeover Booking Service. All Rights Reserved
+    </div>
+    </div>
+    </div>
+    </section>
+</body>
+</html>

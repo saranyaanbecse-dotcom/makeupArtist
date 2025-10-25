@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <style>
+        body{
+            font-style:  Roboto;
+            background: #EBE7E7;
+        }
+        .logo{
+            align-items: start;
+        }
+        .navbar {
+            display: flex;
+            position: static;
+            align-items: center;
+            justify-content: space-between;
+            top: 0px;
+            background:#583150;
+            background-blend-mode: darken;
+            background-size: cover;
+            color: white;
+            padding: 10px 20px;
+        }
+
+        .nav-list {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-list li {
+            margin-right: 20px;
+        }
+
+        .nav-list li:last-child {
+            margin-right: 0;
+        }
+
+        .nav-list li a {
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            transition: color 0.3s ease-in-out;
+        }
+
+        .nav-list li a:hover {
+            color: #96906f;
+            /* Change the color on hover */
+        }
+
+        .rightNav {
+            text-align: right;
+        }
+
+        #search {
+            padding: 8px;
+            font-size: 16px;
+            border: 2px solid #fff;
+            border-radius: 8px;
+           color: #96906f;
+           max-width: 100%;
+        }
+       .container { 
+       
+			display: flex; 
+			justify-content: space-between; 
+			max-width: 100%; 
+			padding: 80px; 
+      color: white;
+      
+		} 
+main { 
+			
+      margin-bottom: 50px;
+		} 
+aside { 
+			
+			margin-bottom: 500px; 
+            align-items: end;
+            justify-content: end;
+            margin-left: 300px;
+
+		} 
+        .img{
+            text-align: end;
+            margin-top: 300px;
+        }
+.button{
+   padding: 10px 40px;
+  background-color: #691457; /* Initial background color */
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* Initial shadow */
+  font-size: 25px;
+}
+.top {
+    height: 430px;
+    background-color: #E877CF;
+    background-position: center;
+    position: relative;
+}
+.add {
+    display: flex;
+    height: 200px;
+    padding: 14px;
+    border-bottom: 1px solid #f3e3e3;
+    background-color: rgb(242, 247, 248);
+}
+.card{
+    align-items: center;
+    text-align: center;
+    background-color: rgb(59, 174, 212);
+    width: 200px;
+    height: 200px;
+}
+.h1
+{
+    font-size: 18px;
+}
+.my-button{
+    padding: 10px 20px;
+    background-color: rgb(219, 201, 201);
+    color: black;
+    border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* Initial shadow */
+}
+.flex-container{
+    display: flex;
+    flex-direction: row;
+}
+.my-div{
+    display: flex;
+    flex-direction: row;
+    background-color: #E877CF;
+    border-radius: 5px;
+    color:black;
+    height: 200px;
+}
+.my-div1{
+    display: flex;
+    flex-direction:row;
+}
+
+   .card1{
+bottom:400px;
+     background-color: #fff;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            padding: 20px; /* Padding inside the card */
+            margin: 10px; /* Margin around each card */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            flex: 1; /* Allow cards to grow and shrink */
+            min-width: 280px; /* Minimum width for responsiveness */
+            max-width: 400px; /* Maximum width for larger screens */
+            box-sizing: border-box; /* Include padding and border in the element's total width and height */
+        }
+
+        .card1 h2 {
+            margin-top: 0;
+            color: #333;
+        }
+
+        .card1 p {
+            color: #666;
+            line-height: 1.6;
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 600px) {
+            .card {
+                margin: 10px 0; /* Adjust margin for smaller screens */
+                min-width: unset; /* Remove min-width to allow full width on small screens */
+                width: 90%; /* Take up more width on smaller screens */
+            }
+   }  
+   .footer {
+  position: absolute;
+  top: 290%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  max-width: 1280px;
+  width: 95%;
+  background:#583150;
+  border-radius: 6px;
+ 
+}
+.footer .footer-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 3.5rem;
+  padding: 60px;
+}
+.footer-row .footer-col h4 {
+  color: #fff;
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+.footer-col .links {
+  margin-top: 20px;
+}
+.footer-col .links li {
+  list-style: none;
+  margin-bottom: 10px;
+}
+.footer-col .links li a {
+  text-decoration: none;
+  color: #bfbfbf;
+}
+.footer-col .links li a:hover {
+  color: #fff;
+}
+.footer-col p {
+  margin: 20px 0;
+  color: #bfbfbf;
+  max-width: 300px;
+}
+.footer-col form {
+  display: flex;
+  gap: 5px;
+}
+.footer-col input {
+  height: 40px;
+  border-radius: 6px;
+  background: none;
+  width: 100%;
+  outline: none;
+  border: 1px solid #7489C6 ;
+  caret-color: #fff;
+  color: #fff;
+  padding-left: 10px;
+}
+.footer-col input::placeholder {
+  color: #ccc;
+}
+ .footer-col form button {
+  background: #fff;
+  outline: none;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s ease;
+}
+.footer-col form button:hover {
+  background: #cecccc;
+}
+.footer-col .icons {
+
+  
+  cursor: pointer;
+  text-align: end;
+}
+.footer-col .icons i {
+  color: #afb6c7;
+}
+.footer-col .icons i:hover  {
+  color: #fff;
+}
+@media (max-width: 768px) {
+  .footer {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    border-radius: 0;
+  }
+  .footer .footer-row {
+    padding: 20px;
+    gap: 1rem;
+  }
+  .footer-col form {
+    display: block;
+  }
+  .footer-col form :where(input, button) {
+    width: 100%;
+  }
+  .footer-col form button {
+    margin: 10px 0 0 0;
+  }
+}
+@media (max-width: 1024px) {
+  .footer {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    transform: none;
+    width: 100%;
+    border-radius: 0;
+  }
+  .footer .footer-row {
+    padding: 20px;
+    gap: 1rem;
+  }
+  .footer-col form {
+    display: block;
+  }
+  .footer-col form :where(input, button) {
+    width: 100%;
+  }
+  .footer-col form button {
+    margin: 10px 0 0 0;
+  }
+}
+
+
+
+    </style>
+</head>
+<body>
+    
+   <nav class="navbar">
+    <div class="logo">
+        <img src="bueaty_lg2-removebg-preview.png" width="100px">
+    </div>
+        <ul class="nav-list">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="rightNav">
+            <input type="text" name="search" id="search" placeholder="Search">
+          <a href="signup.html"> <img src="proicon.jpg" width="40px" margin-top="300px" margin-bottom="300px"></a>
+        </div>
+    </nav>
+    <div class="top">
+          <div class="container"> 
+		<main> 
+			
+		 <h1>Quality Bridal Makeup & Hair Styling Services</h1>
+     <p style="font-size: 24px;">Certified Professionals To Cater Your Bridal Makeup & Hair Styling Needs.</p>
+     <button class="button">Request Quote ></button>
+   
+    </main>
+     <aside> 
+			<img src="face2-removebg-preview.png" width="450px" height="350px" >
+		</aside> 
+      </div>
+      </div>
+      <div class="bottom">
+            <div class="add">
+                <div class="card" style="margin-left: 50px;">
+                    <button style="background-color: black; text-align: center; width:50px"></button>
+               <h1 style="font-size: 18px;">BRIDAL MAKEUP</h1>   <br><br><br>  
+               <button class="my-button">BOOK NOW</button>
+                </div>
+                <img src="bridel2.jpeg" width="200px" height="200px">
+                <div class="card">
+                    <button style="background-color: black; text-align: center; width:50px"></button>
+               <h1 style="font-size: 18px;">PARTY MAKEUP</h1>   <br><br><br>  
+               <button class="my-button">BOOK NOW</button>
+                </div>
+               
+                <img src="party w2.jpg" width="200px" height="200px"><br><br><br>
+            </div>
+             <div class="flex-container">
+            <img src="hairst.jpg" width="200px" height="200px" style="margin-left: 60px;">
+            <div class="card" style="top: 100px;">
+                 <button style="background-color: black; text-align: center; width:50px"></button>
+               <h1 style="font-size: 18px;">HAIR STYLING</h1> 
+               <button class="my-button">BOOK NOW</button>
+            </div>
+            <img src="saree drap.jpg" width="200px" height="200px">
+            <div class="card" style="top: 100px;">
+            <button style="background-color: black; text-align: center; width:50px"></button>
+               <h1 style="font-size: 18px;">HAIR STYLING</h1> 
+               <button class="my-button">BOOK NOW</button>
+               </div>
+            </div>
+            </div>
+            <div class="my-div">
+          <img src="makeover-removebg-preview.png" width="200px" height="200px">
+          
+            <aside>
+                <h1>Why Choose Us?</h1>
+                <ul>
+                    <li>Industry Standard Quality Products</li>
+                    <li>Bridal Makeup And Hairstyling Services Provided<br> by Friendly Certified Professionals with Advanced Techniques</li>
+                    <li>Certified Bridal Makeup And Hairstyling Professionals At Affortable Budgets.</li>
+                </ul>
+            </aside>
+            </div>
+             </div> 
+              <div class="my-div1">
+                <main>
+             <img src="bueaty_pr2-removebg-preview.png"></main>
+             <aside>
+                <img src="bueaty_pr-removebg-preview.png">
+             </aside>     
+             </div> 
+               
+             <section class="footer">
+      <div class="footer-row">
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="portfolio.html">Portfolio</a></li>
+            <li><a href="#">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Services</h4>
+          <ul class="links">
+            <li><a href="#">Mission</a></li>
+            <li><a href="#">Integrations</a></li>
+            <li><a href="#">Features</a></li>
+            <li><a href="#">Pricing</a></li>
+            <li><a href="#">Industries</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Other Links</h4>
+          <ul class="links">
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Testimonials</a></li>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Cancellation and Refund</a></li>
+            <li><a href="#">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contact Info</h4>
+          <ul class="links" style="color:#bfbfbf;">
+            <li><img src="map.png" width="20px">8-2-686/DR/9. Banjara Hills, Hyderabad, Telangana 500034</li>
+            <li><img src="phone.png" width="20px">+91-869-011-0011</li>
+            <li><img src="email.png" width="20px">bookingmyna@gmail.com</li>
+          </ul>
+          
+         
+        </div>
+        <div style="color:#bfbfbf">
+          _______________________________________________________________________________________________________________________
+      
+    <br>&copy;2008-2025 Makeover Booking Service. All Rights Reserved
+    </div>
+    </div>
+    </div>
+    </section>
+</body>
+</html>
